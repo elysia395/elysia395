@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="437.180163870173" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="437.180163870173" y="0" width="12.345396517292222" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="449.5255603874652" y="0" width="3.835233953601224" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="453.3607943410665" y="0" width="3.250228634353012" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="456.6110229754195" y="0" width="1.6952164094141362" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="458.3062393848336" y="0" width="0.940667052389929" height="8" fill="#e38c00"/>
-                    <rect mask="url(#languages-bar)" x="459.2469064372235" y="0" width="0.5120662946303589" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="459.7589727318539" y="0" width="0.241027268146102" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="437.24645529644494" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="437.24645529644494" y="0" width="12.309533247356011" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="449.555988543801" y="0" width="3.8240926321901325" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="453.3800811759911" y="0" width="3.2407867483265127" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="456.6208679243176" y="0" width="1.6902918204302215" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="458.3111597447478" y="0" width="0.9379344227516093" height="8" fill="#e38c00"/>
+                    <rect mask="url(#languages-bar)" x="459.24909416749944" y="0" width="0.5105787464804197" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="459.75967291397984" y="0" width="0.24032708602012465" height="8" fill="#F05138"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -102,7 +102,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.788 2.788 0 01-1.436-.874A3.21 3.21 0 003 10c0 2.53 2.164 4.5 4.998 4.5zM9.533.753C9.496.34 9.16.009 8.77.146 7.035.75 4.34 3.187 5.997 6.5c.344.689.285 1.218.003 1.5-.419.419-1.54.487-2.04-.832-.173-.454-.659-.762-1.035-.454C2.036 7.44 1.5 8.702 1.5 10c0 3.512 2.998 6 6.498 6s6.5-2.5 6.5-6c0-2.137-1.128-3.26-2.312-4.438-1.19-1.184-2.436-2.425-2.653-4.81z"/>
                             </svg>
-                            Current streak 12 days
+                            Current streak 13 days
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1123,6 +1123,11 @@
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.3243243243243246 0,1.3243243243243243 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.3243243243243243 1.7,2.3243243243243246 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 8.18918918918919)">
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.810810810810811 0,1.810810810810811 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.810810810810811 1.7,2.810810810810811 z"/>
                             </g>
                         </g>
                     </g>
