@@ -65,3 +65,20 @@ _Author of **[dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-e
 <p align="center">📮 有事找我：<a href="mailto:chenshengyu395@gmail.com">chenshengyu395@gmail.com</a></p>
 
 ![](https://komarev.com/ghpvc/?username=elysia395&color=39C5BB&style=flat-square)
+
+## Open Source & Agent Research
+
+**Original projects**
+- **[dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)** — 10.4k★ · 19 releases · 252 merged PRs. Brings Wallpaper Engine scenes / web / video wallpapers into the DSH chat UI (WebGL, liquid-glass UI, zero token overhead for the agent).
+- **[NightBoard68](https://github.com/elysia395/NightBoard68)** — Turn an Android phone into a 68-key Bluetooth HID keyboard + touchpad for a PC, with zero software on the computer.
+- **[Student-Handbook-Agent](https://github.com/elysia395/Student-Handbook-Agent)** — RAG-based student handbook assistant: LLM function calling, multi-turn memory, source citations.
+- **[prismux-feishu](https://github.com/elysia395/prismux-feishu)** — Feishu/Lark private-chat plugin for the Prismux daemon (long connection, allow-list, message dedupe, reply).
+
+**External contributions**
+- **[vllm-project/semantic-router](https://github.com/vllm-project/semantic-router)** — 2 merged PRs + 1 open PR (feedback evaluation comparability, docs, metrics Service/port alignment); claimed and worked on 3 related issues.
+- **[Fish-under-sea/Atoll](https://github.com/Fish-under-sea/Atoll)** — 4 merged PRs (agent pagination & timing, token accounting, mihomo/Clash integration, UI fixes).
+- **[Fish-under-sea/Prismux](https://github.com/Fish-under-sea/Prismux)** — 1 merged PR (ChatComposer mascot plugin slot).
+- 28 external PRs (16 merged) and 18 external issues across 22 public repositories in the past year, including awesome-dsh-plugin, Atoll-Plugins, magpie-purge and DSH-better-sidebar.
+
+**Agent research & practice**
+- Hands-on with local agent workbenches — 24h agent loops, multi-agent orchestration, long-term memory and tooling in the Prismux ecosystem; built a RAG + function-calling student-handbook agent and a Feishu plugin for a 24h chief-secretary agent.
